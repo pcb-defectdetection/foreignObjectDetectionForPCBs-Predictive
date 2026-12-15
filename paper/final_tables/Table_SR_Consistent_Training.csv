@@ -1,0 +1,5 @@
+regime,mAP50_mean,mAP50_95_mean,micro_ap50_mean,meso_ap50_mean,macro_ap50_mean,cs_ap50_mean,cfo_ap50_mean
+Direct_Trained_Direct_Test,0.7918,0.4211,0.7194,0.8232,0.738,0.7038,0.6498
+SwinIR_Trained_SR_Test,0.7882,0.4208,0.7057,0.8243,0.7405,0.707,0.641
+Hybrid_Oracle_SwinIR_Direct,0.7891,0.419,0.7047,0.8196,0.724,0.7101,0.6419
+Hybrid_LearnedGate_SwinIR_Direct,0.7871,0.4192,0.6969,0.8189,0.7359,0.7007,0.6392

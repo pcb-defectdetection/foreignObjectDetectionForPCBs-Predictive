@@ -1,0 +1,18 @@
+{
+  "total_images": 10259,
+  "native_w_min": 108,
+  "native_w_med": 226,
+  "native_w_max": 226,
+  "native_h_min": 108,
+  "native_h_med": 226,
+  "native_h_max": 226,
+  "v2_gate_sr_count": 10259,
+  "v2_gate_sr_pct": 100.0,
+  "oracle_sr_count": 4603,
+  "oracle_sr_pct": 44.87,
+  "v2_vs_oracle_kappa": 0.0,
+  "train_gt_instances": 13287,
+  "ival_gt_instances": 2897,
+  "test_gt_instances": 4092,
+  "total_gt_instances": 20276
+}

@@ -4,6 +4,15 @@ A decoupled inspection system for printed circuit board (PCB) surface defects an
 
 ---
 
+## Paper Benchmark Code vs. Web Demonstration App
+
+This repository hosts two distinct layers that share no hidden runtime coupling:
+
+1. **`paper/` (Scientific Reports v3.0 Benchmark Suite):** Frozen evaluation code (`paper/lib/pcb_rev_lib.py` implementing exact Eq. 9 Confidence-Discounted WBF `fuse_cdwbf`), pretrained `SwinIR-light x2` evaluation, deterministic leak-free `7,000 / 1,208 / 2,051` DsPCBSD+ splits (`paper/splits/`), routing tables (`paper/routing_tables/`), 20 gzip prediction archives (`paper/predictions/`), `NB00-NB08` notebooks (`paper/notebooks/`), and final aggregated tables/figures (`paper/final_tables/`, `paper/final_figures/`). Trained `.pt` weights are distributed via the GitHub Release / Zenodo archive.
+2. **`backend/` & `frontend/` (Web Demonstration App):** Lightweight FastAPI + Celery + Next.js interactive inspection demo using `bicubic+unsharp` (`SR_POLICY=off` supported) and `ensemble_boxes` WBF for practical low-VRAM/CPU deployment. See [paper/README.md](paper/README.md) for benchmark reproduction commands.
+
+---
+
 ## Architecture Overview
 
 Industrial automated optical inspection (AOI) requires both low inference latency for production line throughput and high recall for microscopic defects. This system separates ingestion, heavy computation, persistence, and visualization across four isolated services:
@@ -82,6 +91,15 @@ Based on the detected defect classes, the system evaluates the root cause in the
 ## Repository Structure
 
 ```
+├── paper/                         # Frozen Scientific Reports v3.0 benchmark code, splits, predictions, and results
+│   ├── lib/                       # pcb_rev_lib.py (CD-WBF Eq. 9, ARR, COCO eval) & test_lib_local.py
+│   ├── notebooks/                 # Self-contained NB00-NB08 notebooks & NB08 aggregator
+│   ├── splits/                    # Disjoint train_7000 / internal_val_1208 / test_2051 lists & class stats
+│   ├── routing_tables/            # ARR quantiles, gate agreement, SR/SAHI ablations
+│   ├── eval_outputs/              # Multi-seed metrics, stats, latency, ONNX profiling, PKU transfer
+│   ├── final_tables/              # Publication CSV and Markdown tables
+│   ├── final_figures/             # Publication 300-DPI PNG figures
+│   └── predictions/               # 20 gzipped COCO prediction archives
 ├── backend/
 │   ├── app/
 │   │   ├── pipeline.py          # Resolution check, super-resolution, dual-track inference, WBF

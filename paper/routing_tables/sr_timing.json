@@ -1,0 +1,6 @@
+{
+  "arr_cpu_ms": 6.554,
+  "bicubic_cpu_ms": 3.65,
+  "enhanced_bicubic_cpu_ms": 8.665,
+  "swinir_gpu_ms": 756.46
+}

@@ -1,0 +1,12 @@
+{
+  "rtdetr_l_s1": {
+    "train_s": 20106.3,
+    "deterministic_fallback": false,
+    "final_batch": 8
+  },
+  "rtdetr_l_s0": {
+    "train_s": 20883.3,
+    "deterministic_fallback": false,
+    "final_batch": 8
+  }
+}

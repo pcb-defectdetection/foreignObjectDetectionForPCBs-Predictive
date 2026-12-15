@@ -1,0 +1,11 @@
+{
+  "cond1_sr_beats_direct_micro_1pt_both_seeds": false,
+  "per_seed_micro_diff_pt": [
+    -1.47,
+    -1.26
+  ],
+  "per_seed_map50_diff_pt": [
+    0.44,
+    -1.16
+  ]
+}

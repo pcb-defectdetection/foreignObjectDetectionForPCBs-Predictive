@@ -1,0 +1,12 @@
+{
+  "gpu_name": "Tesla T4",
+  "n_gpus": 2,
+  "best_mode": "concurrent_2gpu",
+  "sustained_frames": 1000,
+  "sustained_fps_1000": 7.4,
+  "weighted_mean_ms": 587.59,
+  "weighted_fps": 1.7,
+  "peak_vram_mb": 918.4,
+  "mean_power_w": 37.5,
+  "peak_power_w": 105.3
+}

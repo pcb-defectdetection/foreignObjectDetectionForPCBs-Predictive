@@ -1,0 +1,10 @@
+route,mode,mean_ms,std_ms,p50_ms,p95_ms,fps,vram_mb
+Direct,sequential,105.029,5.657,104.088,115.675,9.52,528.1
+Direct,concurrent_1gpu,116.724,9.767,114.112,134.368,8.57,681.4
+Bicubic_SR,sequential,110.698,5.513,109.931,119.901,9.03,658.1
+Bicubic_SR,concurrent_1gpu,121.291,9.124,119.327,136.63,8.24,681.4
+SwinIR_SR,sequential,538.843,19.7,535.049,574.865,1.86,876.4
+SwinIR_SR,concurrent_1gpu,596.349,26.796,599.643,639.836,1.68,876.4
+Direct,concurrent_2gpu,134.396,9.39,134.655,149.301,7.44,646.6
+Bicubic_SR,concurrent_2gpu,141.178,9.487,142.083,154.295,7.08,646.6
+SwinIR_SR,concurrent_2gpu,1144.422,23.436,1143.762,1186.957,0.87,918.4

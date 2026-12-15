@@ -1,0 +1,22 @@
+{
+  "yolo26n_s0": {
+    "train_s": 10227.5,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  },
+  "yolo26n_s2": {
+    "train_s": 8166.3,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  },
+  "yolo26n_s1": {
+    "train_s": 10224.9,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  },
+  "yolo26n_320_s0": {
+    "train_s": 7592.4,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  }
+}

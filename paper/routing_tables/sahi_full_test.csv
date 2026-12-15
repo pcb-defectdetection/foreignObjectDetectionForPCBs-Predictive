@@ -1,0 +1,2 @@
+method,mAP50,mAP50_95,micro_ap50,precision,recall,f1,gpu_ms_per_img
+YOLO26n_SAHI_112,0.5887,0.2905,0.4858,0.3239,0.7996,0.461,130.34

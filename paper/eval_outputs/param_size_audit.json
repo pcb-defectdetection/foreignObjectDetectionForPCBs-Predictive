@@ -1,0 +1,12 @@
+{
+  "YOLO26n": {
+    "pt_disk_mb": 5.211,
+    "fused_params": 2391679,
+    "unfused_params": 2537774
+  },
+  "RT-DETR-L": {
+    "pt_disk_mb": 63.181,
+    "fused_params": 32002235,
+    "unfused_params": 32824571
+  }
+}

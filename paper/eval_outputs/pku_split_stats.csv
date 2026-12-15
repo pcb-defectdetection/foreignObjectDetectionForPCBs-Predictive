@@ -1,0 +1,4 @@
+split,source_boards,tiled_crops,total_instances
+train,485,2713,2752
+val,69,384,385
+test,139,734,754

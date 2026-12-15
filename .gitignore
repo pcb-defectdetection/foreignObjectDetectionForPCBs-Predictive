@@ -59,3 +59,15 @@ Thumbs.db
 # Notebook backups and checkpoints stay on disk but out of the repository
 *_colab_backup.ipynb
 .ipynb_checkpoints/
+
+# Local peer-review correspondence, internal drafts, personal submission docs & scratch files
+Reports and Docs/IEEE Revisions/
+Reports and Docs/Final Review/
+Reports and Docs/Results in Engg/
+paper submissions/
+revision_v3/
+All Papers/elsevier paper.pdf
+Kaggle_Full_Evaluation_and_Ablations.ipynb
+scratch_check.py
+paper/weights/
+**/__MACOSX/

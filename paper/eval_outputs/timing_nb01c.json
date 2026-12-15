@@ -1,0 +1,17 @@
+{
+  "yolo26s_s0": {
+    "train_s": 10002.9,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  },
+  "yolo26m_s0": {
+    "train_s": 18679.1,
+    "deterministic_fallback": false,
+    "final_batch": 16
+  },
+  "rtdetr_l_s2": {
+    "train_s": 21210.1,
+    "deterministic_fallback": false,
+    "final_batch": 8
+  }
+}
