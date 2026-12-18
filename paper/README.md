@@ -12,9 +12,10 @@ Unlike the interactive FastAPI + Celery + Next.js web demonstration application 
 ## Directory Layout
 
 - `lib/`: `pcb_rev_lib.py` (single source of truth for CD-WBF, ARR, COCO eval, statistical tests) and `test_lib_local.py` (unit tests).
-- `notebooks/`: Self-contained reproducible notebooks `NB00` through `NB08`, `build_notebooks.py`, and `NB08_aggregate_tables_figures.py`.
+- `notebooks/`: Self-contained reproducible notebooks `NB00` through `NB09`, `build_notebooks.py`, and `NB08_aggregate_tables_figures.py`.
 - `splits/`: Relative POSIX split file lists (`train_7000.txt`, `internal_val_1208.txt`, `test_2051.txt`) and `dataset_distribution.csv`.
 - `routing_tables/`: ARR feature quantiles, gate agreement (`kappa`, ROC-AUC), full ARR/SR ablation, SAHI comparison, resolution ladder, and SR-consistent training outputs.
+- `eval_outputs/nb09/`: NB09 outputs: matched-rate routing table (direct, blanket SwinIR, learned ARR, random routing), ARR threshold sweep and Fig. S4, nine-class SwinIR-minus-direct AP@50 (Table S6), scale-wise routing comparison, gate routing per test image, and `check_against_manuscript.csv`.
 - `eval_outputs/`: Multi-seed summary metrics, per-class/scale-wise tables, paired statistical tests, confusion matrix, CS/CFO failure metadata, GPU latency/power logs, CPU compression + ONNX op-profile CSVs, and PKU-Market-PCB transfer results.
 - `final_tables/`: Aggregated CSV and Markdown publication tables.
 - `final_figures/`: Publication-ready 300-DPI PNG figures (`Fig1`, `Fig2`, `Fig5`, `Fig6`, `Fig_Augmentations`, `Fig_Failure_CS_CFO`, `Fig_Fusion_Sensitivity`).
@@ -44,4 +45,5 @@ Unlike the interactive FastAPI + Celery + Next.js web demonstration application 
    - `NB01a_train_S1_gpu.ipynb`, `NB01b_train_S2_gpu.ipynb`, `NB01c_train_S3_gpu.ipynb` (parallel)
    - `NB02_eval_fusion_cpu.ipynb`, `NB03_arr_sr_ablation_gpu.ipynb`, `NB04_sr_consistent_training_gpu.ipynb`, `NB05_latency_gpu.ipynb`, `NB06_compression_cpu.ipynb`, `NB07_cross_dataset_pku_gpu.ipynb`
    - `NB08_aggregate_tables_figures.py`
-3. Model weights (`*_best.pt`, ~200 MB total) are excluded from Git history to keep the repository lightweight and are attached to the corresponding GitHub Release (`v3.0-scirep`) and Zenodo DOI archive.
+   - `NB09_arr_classwise_analysis_gpu.ipynb` (after NB02; needs the six checkpoints, `tuned_fusion_params.json` and `predictions/yolo26n_s{0,1,2}_test.json.gz`)
+3. Model weights (`*_best.pt`, ~200 MB total) are excluded from Git history to keep the repository lightweight and are attached as assets to the GitHub Release `v3.0.2` (the Zenodo archive holds the source snapshot of this repository, not the release assets).

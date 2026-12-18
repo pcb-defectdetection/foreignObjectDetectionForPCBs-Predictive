@@ -1,0 +1,9 @@
+{
+  "train_oracle_sr_rate": 0.44571428571428573,
+  "ival_oracle_sr_rate": 0.4685430463576159,
+  "threshold": 0.4495852602731111,
+  "ival_routed_sr_rate": 0.4685430463576159,
+  "test_sr_images": 885,
+  "test_sr_rate": 0.43149683081423695,
+  "test_oracle_sr_rate_reference": 0.447098976109215
+}
